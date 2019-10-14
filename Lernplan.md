@@ -8,7 +8,7 @@
 ##### -Konzeption und Beschreibung der REST Schnittstelle
 ##### -Konzeption der Anwendungslogik
 ##### -Konzeption der internen Datenstrukturen
-##### -Einbindung eines externen Web Service, der zurAnwendungslogik beiträgt begründete Auswahl des Service / ##### -Betrachtung von Alternativen
+##### -Einbindung eines externen Web Service, der zurAnwendungslogik beiträgt begründete Auswahl des Service / Betrachtung von Alternativen
 ##### -Implementierung eines Proof-of-Concept ggfs. Iteration des Domänenmodells.
 
 #### 3. Meilenstein 23.01.2020
