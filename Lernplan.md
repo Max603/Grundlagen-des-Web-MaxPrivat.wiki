@@ -3,6 +3,6 @@
 #### 3. Meilenstein 23.01.2020
 
 #### Lernplan
-##### Konzeptionierung von einer Projekt Idee
-##### Einarbeitung in Node JS
-##### Anfang der Umsetzung der Projekt Idee
+##### -Konzeptionierung von einer Projekt Idee
+##### -Einarbeitung in Node JS
+##### -Anfang der Umsetzung der Projekt Idee
