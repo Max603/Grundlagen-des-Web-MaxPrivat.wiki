@@ -1,5 +1,5 @@
 #### 1. Meilenstein 07.11.2019
-#####-Identifikation und Verfolgung persönlicher Lernziele bzgl. JS und NodeJS
+##### -Identifikation und Verfolgung persönlicher Lernziele bzgl. JS und NodeJS
 -Einarbeitung in github und durchgängige Verwendung in der Projektarbeit
 -Identifikation und Beschreibung einer Projektidee im Team
 -Entwicklung und Diskussion alternativer Domänenmodelle für die Projektidee
