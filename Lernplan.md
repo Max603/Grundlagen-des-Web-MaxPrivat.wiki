@@ -24,5 +24,9 @@
 
 #### Lernplan
 ##### -Konzeptionierung von einer Projekt Idee
+##### -Erstellen eines Domänenmodels
 ##### -Einarbeitung in Node JS
+##### -Bearbeitung Aufgabenblatt 1
 ##### -Anfang der Umsetzung der Projekt Idee
+##### -Einbinden der Google NEWS/Trends REST API
+#####
